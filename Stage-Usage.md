@@ -4,7 +4,7 @@ When you need to set your branch on stage, for example for testing before the me
 * If you just need to update to the latest master, no need to update the page - just make sure someone isn't already using it on another branch.
 
 Current:
-* https://github.com/open-craft/opencraft/pull/99 omar@opencraft.com
+* Free, on master
 
 Past:
-* http://github.com/your/pr/url xavier@opencraft.com - Testing some stuff to show an example on this page
+* https://github.com/open-craft/opencraft/pull/99 omar@opencraft.com - Testing New Relic Synthetics integration
