@@ -1,4 +1,7 @@
-When you need to set your branch on stage, for example for testing before the merge, or a product review, edit this page with a link to your PR/branch, your name and what you are testing. When you are done, set back stage to the master branch, and edit this page to indicate that it's free again!
+When you need to set your branch on stage, for example for testing before the merge, or a product review, or when you need to update stage to the latest master or switch to your own branch, check this page to see if it is already in use. 
+
+* If it's free and you switch it to your own branch, update that page until you're done. When you are done, set back stage to the master branch, and edit this page to indicate that it's free again!
+* If you just need to update to the latest master, no need to update the page - just make sure someone isn't already using it on another branch.
 
 Current:
 * Stage is free! (current branch: master)
