@@ -4,7 +4,7 @@ When you need to set your branch on stage, for example for testing before the me
 * If you just need to update to the latest master, no need to update the page - just make sure someone isn't already using it on another branch.
 
 Current:
-* https://github.com/open-craft/opencraft/pull/98 tim@opencraft.com - Password validation
+* https://github.com/open-craft/opencraft/pull/102 tim@opencraft.com - Password validation
 
 Past:
 * https://github.com/open-craft/opencraft/pull/98 matjaz@opencraft.com - External Domains
