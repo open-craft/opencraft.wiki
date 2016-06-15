@@ -4,9 +4,10 @@ When you need to set your branch on stage, for example for testing before the me
 * If you just need to update to the latest master, no need to update the page - just make sure someone isn't already using it on another branch.
 
 Current:
-* Test stateless playbook
+* Free
 
 Past:
+* https://github.com/edx/configuration/pull/3118 - Playbook for stateless production instances
 * https://github.com/open-craft/opencraft/pull/102 tim@opencraft.com - Password validation
 * https://github.com/open-craft/opencraft/pull/98 matjaz@opencraft.com - External Domains
 * https://github.com/open-craft/opencraft/pull/99 omar@opencraft.com - New Relic Synthetics integration
