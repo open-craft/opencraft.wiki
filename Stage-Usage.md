@@ -4,7 +4,7 @@ When you need to set your branch on stage, for example for testing before the me
 * If you just need to update to the latest master, no need to update the page - just make sure someone isn't already using it on another branch.
 
 Current:
-available
+* https://github.com/open-craft/opencraft/pull/109 matjaz@opencraft.com – Update ansible vars and enable some features
 
 Past:
 * https://github.com/open-craft/opencraft/pull/108 smarnach@opencraft.com – Set CMS_HOSTNAME Ansible variable to the Studio domain
