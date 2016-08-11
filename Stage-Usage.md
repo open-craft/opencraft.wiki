@@ -4,7 +4,7 @@ When you need to set your branch on stage, for example for testing before the me
 * If you just need to update to the latest master, no need to update the page - just make sure someone isn't already using it on another branch.
 
 Current:
- * available
+ * https://github.com/open-craft/opencraft/tree/smarnach/enable-swift-config sven@opencraft.com
 
 Past:
 * https://github.com/open-craft/opencraft sven@opencraft.com - Automatic user creation
