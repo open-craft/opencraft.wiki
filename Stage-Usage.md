@@ -4,9 +4,10 @@ When you need to set your branch on stage, for example for testing before the me
 * If you just need to update to the latest master, no need to update the page - just make sure someone isn't already using it on another branch.
 
 Current:
-* https://github.com/open-craft/opencraft/pull/145 – Load balancer support (sven@opencraft.com)
+* available
 
 Past:
+* https://github.com/open-craft/opencraft/pull/145 – Load balancer support (sven@opencraft.com)
 * https://github.com/open-craft/opencraft/pull/131 sven@opencraft.com – More flexible stable version config
 * https://github.com/open-craft/opencraft/tree/smarnach/enable-swift-config sven@opencraft.com
 * https://github.com/open-craft/opencraft sven@opencraft.com - Automatic user creation
