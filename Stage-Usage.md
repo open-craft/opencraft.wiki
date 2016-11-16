@@ -4,7 +4,7 @@ When you need to set your branch on stage, for example for testing before the me
 * If you just need to update to the latest master, no need to update the page - just make sure someone isn't already using it on another branch.
 
 Current:
-* available
+* https://github.com/open-craft/opencraft/pull/155 – Swift flag (sven@opencraft.com)
 
 Past:
 * https://github.com/open-craft/opencraft/pull/145 – Load balancer support (sven@opencraft.com)
