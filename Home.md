@@ -1,3 +1,3 @@
 Welcome to the opencraft wiki!
 
-* [Stage usage](Stage Usage)
+* [[Stage usage|Stage Usage]]
