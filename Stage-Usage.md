@@ -4,7 +4,7 @@ When you need to set your branch on stage, for example for testing before the me
 * If you just need to update to the latest master, no need to update the page - just make sure someone isn't already using it on another branch.
 
 Current:
-* https://github.com/open-craft/opencraft/pull/202 – ecommerce and discovery support (Sven)
+* https://github.com/open-craft/opencraft/pull/211 – Serve static files via nginx (Sven)
 
 Past:
 * https://github.com/open-craft/opencraft/pull/155 – Swift flag (sven@opencraft.com)
